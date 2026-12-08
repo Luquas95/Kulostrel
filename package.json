@@ -18,13 +18,13 @@
     "test": "bun test"
   },
   "dependencies": {
-    "blit386": "^1.8.0"
+    "blit386": "^1.9.2"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.5.7",
-    "@blit386/kit": "^1.8.0",
+    "@biomejs/biome": "^2.6.10",
+    "@blit386/kit": "^1.9.2",
     "blit386-term": "github:Luquas95/Blit386_ASCI",
-    "prettier": "^3.9.6",
-    "vite": "^8.1.5"
+    "prettier": "^3.10.2",
+    "vite": "^8.4.1"
   }
 }
