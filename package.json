@@ -17,12 +17,12 @@
     "test": "bun test"
   },
   "dependencies": {
-    "blit386": "^1.9.2"
+    "blit386": "^1.10.2"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.10",
-    "@blit386/kit": "^1.9.2",
-    "prettier": "^3.10.2",
-    "vite": "^8.4.1"
+    "@biomejs/biome": "^2.6.12",
+    "@blit386/kit": "^1.10.2",
+    "prettier": "^3.10.3",
+    "vite": "^8.4.5"
   }
 }
