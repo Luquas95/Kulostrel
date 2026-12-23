@@ -58,21 +58,27 @@ Potřebuješ [Bun](https://bun.sh) 1.3+.
 ```bash
 bun install
 bun run dev    # v prohlížeči (adresu vypíše terminál)
-bun run term   # v terminálu přes blit-term (Luquas95/Blit386_ASCI)
 bun test       # testy herní logiky
 ```
 
 ### Hraní v terminálu
+
+Hra o terminálu nic neví. V terminálu ji spustí samostatný nástroj
+[blit-term](https://github.com/Luquas95/Blit386_ASCI), který se instaluje jednou pro všechny hry:
+
+```bash
+bun add -g github:Luquas95/Blit386_ASCI
+```
+
+Pak ve složce hry (po `bun install`) stačí `blit-term`.
 
 Obraz hry má 128 × 80 pixelů a jeden znak terminálu ukazuje 1 × 2 pixely. Pro ostrý obraz proto terminál potřebuje aspoň
 **128 sloupců a 40 řádků** (41 se stavovým řádkem; zjistíš příkazem `stty size`, vypíše řádky a sloupce). Menší terminál
 musí obraz zmenšit a ten se pak rozmaže: zvětši okno nebo zmenši písmo. Když je terminál aspoň dvakrát větší (256 × 80),
 obraz se ostře zvětší.
 
-Příkazy `bun run ...` spouštěj ve složce hry.
-
-- `bun run term -- --status` přidá stavový řádek (fps, velikost); zabere jeden řádek navíc.
-- `bun run term -- --scale nearest` zmenšuje bez rozmazání, ale vynechává pixely.
+- `blit-term --status` přidá stavový řádek (fps, velikost); zabere jeden řádek navíc.
+- `blit-term --scale nearest` zmenšuje bez rozmazání, ale vynechává pixely.
 - Nejlépe se hraje v Kitty, WezTerm, Ghostty nebo foot (hlásí i uvolnění kláves).
 
 ### Na Androidu v Termuxu
