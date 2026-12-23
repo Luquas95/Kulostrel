@@ -235,3 +235,11 @@ Run `npx blit agents sync` after a kit update (`npx blit upgrade`) to refresh th
 ## Your notes
 
 Add project-specific notes for Claude here. This section is yours.
+
+## Interní dokumentace
+
+Interní dokumentace projektu (specifikace, návrhy, plány, rozhodnutí, revize,
+pracovní poznámky) se v tomto repozitáři nevede. Je v repozitáři interní dokumentace
+na Forgejo, ve složce `Kulostrel/`. Hledej ji tam a nové interní dokumenty zakládej
+tam, ne sem. V tomto repozitáři je jen veřejná dokumentace (README, CHANGELOG
+a referenční dokumentace pro uživatele a přispěvatele).
