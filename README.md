@@ -75,6 +75,26 @@ Příkazy `bun run ...` spouštěj ve složce hry.
 - `bun run term -- --scale nearest` zmenšuje bez rozmazání, ale vynechává pixely.
 - Nejlépe se hraje v Kitty, WezTerm, Ghostty nebo foot (hlásí i uvolnění kláves).
 
+### Na Androidu v Termuxu
+
+V [Termuxu](https://termux.dev) nejdřív jednou nainstaluj blit-term (připraví i zvuk a lištu kláves pro hry):
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/Luquas95/Blit386_ASCI/main/termux/install.sh | bash
+```
+
+Pak hru stáhni do `~/games` a spusť:
+
+```bash
+cd ~/games
+git clone https://github.com/Luquas95/Kulostrel.git
+blit-play Kulostrel
+```
+
+Míří se a střílí ťuknutím do herní plochy, případně šipkami a mezerníkem na liště nad klávesnicí. Na desetipalcovém
+tabletu na šířku se obraz vejde 1 : 1 i s vysunutou klávesnicí. Podrobnosti jsou v README blit-term, oddíl
+[Android (Termux)](https://github.com/Luquas95/Blit386_ASCI#android-termux).
+
 ## Struktura
 
 - `src/game.js` - herní smyčka: vstup, stavy hry, vykreslování.
